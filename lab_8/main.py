@@ -6,7 +6,7 @@ from routers import router
 
 models.Base.metadata.create_all(bind=engine)
 
-app = FastAPI(title='Lab 8: Nginx & Security')
+app = FastAPI(title='Lab 8: Nginx & Security', root_path='/api')
 
 # Настройка CORS
 app.add_middleware(
